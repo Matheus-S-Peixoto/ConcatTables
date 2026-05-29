@@ -16,4 +16,4 @@ const readWorkbooks = () => {
     return workbooks;
 };
 
-module.exports = {readWorkbooks};
+module.exports = { readWorkbooks };
